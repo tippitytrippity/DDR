@@ -1,0 +1,498 @@
+Class 3B: Building a Credit Investment Thesis
+1.   Preliminaries: p, δ, and current capital structure
+
+2.   Deeper dive on p
+     a.   Sources and uses
+     b.   Industry analysis
+     c.   Profitability and forecasting
+     d.   Liquidity and maturity
+
+
+3.   Deeper dive on δ
+     a.   Valuation and priority structure
+     b.   Covenants
+     c.   Strategic considerations
+
+
+4.   Pricing, coupons, and principal payments
+
+5.   Final investment recommendation
+
+1
+Framework Robust for Broader Credit
+• The framework developed here fits many credit
+  investments
+• Initial underwriting of a loan or a bond
+    • Can be a small business bank or financing
+      company loan
+    • Middle-market, PE-sponsored loan
+    • Broadly syndicated loan or corporate bond
+• Also works for secondary trading opportunity
+
+2
+Always Remember the Key Formula!
+
+
+               1 − 𝑝𝑝 ∗ 1 + 𝐶𝐶 + 𝑝𝑝 ∗ 𝛿𝛿
+          𝑉𝑉 =
+                      1 + 𝑟𝑟𝑓𝑓 + 𝜇𝜇
+
+• The value of a credit position is closely related to
+  the default rate p and recovery rate δ
+• Let’s begin …
+
+
+3
+              Step 1:
+p, δ, and current capital structure
+Starting Point for Probability of Default
+• Debt investors focus closely on “payment
+  default,” or the event that means they receive
+  less than the contractually-owed amount
+• What statistics or items do investors focus on
+  most? What predicts corporate default?
+• We will start with credit ratings, and also look at
+  other measures commonly used
+
+
+
+5
+Issuer versus Issue-Specific Default
+• Technically, a corporation could selectively
+  default on a specific debt issue, or instrument
+• But almost all corporate debt for an issuer
+  contains cross-default clauses – you default on
+  one debt instrument, you default on them all!
+• As a result, the notion of default we will use is
+  based on an issuer, and for most discussion we
+  assume an issuer defaults on all instruments
+  when it defaults
+
+6
+Issuer Credit Ratings
+• Every corporation that has any debt issue rated
+  receives an “issuer,” or “entity” credit rating by
+  the rating agency
+• Issues are also rated, notched up or down based
+  on priority
+                                                               S&P   Moody’s
+    Issuer    Calpine Corp                                      B      B1
+              US$1 bil sr secd revolv bank ln due 12/31/2014   B+      B1
+     Issues   US$6 bil sr secd term bank ln due 12/31/2014     B+      B1
+              US$1.2 bil 7.5% nts due 10/15/2017               B+      B1
+
+
+
+7
+Ratings Categories
+                        MOODY’S   STANDARD & POOR’S   FITCH
+                          Aaa            AAA            AAA
+                          Aa1            AA+            AA+
+                          Aa2             AA             AA
+                          Aa3             AA-           AA-
+                           A1             A+             A+
+                           A2              A             A
+                           A3             A-             A-
+     Investment Grade     Baa1           BBB+          BBB+
+                          Baa2           BBB            BBB
+                          Baa3           BBB-          BBB-
+                          Ba1            BB+           BB+
+                          Ba2             BB            BB
+      Non-Investment      Ba3            BB-           BB-
+          Grade           B1              B+            B+
+                          B2              B             B
+                          B3              B-            B-
+                          Caa            CCC           CCC
+                          Ca             CC            CC
+                           C              C             C
+                                          D             D
+
+
+
+8
+Why Ratings are Useful
+
+
+
+
+9
+Moving Beyond Credit Ratings
+• Ratings are a function of certain accounting
+  ratios, and the statistical power is strong
+
+
+• Some firms do not have credit ratings, we need
+  some way of assessing probability of default
+
+
+• We can learn a lot about likelihood of default by
+  examining covenants on senior secured loans
+
+10
+What Do those who Monitor Default Follow?
+• Loan covenants give us a good sense of what
+  determines default probability
+• Frequency of covenants by credit rating: debt to
+  cash flow and coverage dominate!
+
+
+
+
+11
+Debt to cash flow
+• Often called “leverage ratio”
+• Some variant of:
+                     Total Debt
+                      EBITDA
+• Where Total Debt includes LT debt, currently
+  maturing long term debt, ST notes/debt
+• Note: since 2019, lease obligations rolled into
+  debt, denominator should be EBITDAR
+
+12
+Coverage Ratios
+• Measure how well uncommitted cash flow can
+  cover cash interest and other recurring cash
+  expenses
+                   EBITDA
+               Interest Expense
+
+• Sometimes exclude CapEx from numerator:
+                EBITDA - CapEx
+                Interest Expense
+
+13
+More Coverage Ratios
+• Fixed charge coverage ratio is the “kitchen sink”
+  approach:
+                       EBITDAR
+     Interest + Amortizing Principal + Rent + CapEx
+
+
+• Rent, amortizing principal, capital expenditures,
+  all considered cash charges that EBITDAR
+  should cover
+
+14
+Pro-tip: Look at Details in Credit Agreement
+• For any specific firm, look at the exact ratio that
+  credit agreement has in its covenants
+• Two advantages of this approach:
+     • “free ride” on the lenders who are monitoring
+     • The covenants themselves are quite
+       important at determining default!
+• There are often adjustments to the main ratios
+
+
+
+15
+Key Ratios by Credit Rating (from Moody’s)
+
+
+
+
+16
+Market Prices of Equity and Debt
+• Market price evolution key to understanding
+  history of the firm
+
+
+• For debt, can use senior unsecured bond price,
+  or a credit default swap spread
+
+
+• Recall central lesson: market prices measure π,
+  not p; the difference is the credit risk premium
+
+17
+Recovery Rates
+• Estimating a potential recovery rate is a
+  complicated task
+     • Contractual protections
+     • Going concern value in restructuring
+     • Liquidation value of assets
+     • Strategic considerations
+• For now, just want to get a rough proxy based on
+  previous defaults in the industry
+
+18
+How Are Recovery Rates Estimated?
+• Most estimates of recovery rates come from
+  rating agencies
+• Recovery rates are typically estimated:
+     • Trading price 30 days after default
+     • Ultimate recovery after restructuring
+       (exchange offer or bankruptcy)
+• Mostly based on large U.S. firms, so use with
+  caution!
+
+19
+Recovery Rates – By Priority (S&P)
+
+
+
+
+ 20
+Recovery Rates – By Industry (S&P)
+
+
+
+
+ 21
+Capital Structure
+• Solid understanding of debt structure of company
+  is an absolute must
+• Subtle issues:
+     • Restricted versus unrestricted cash
+     • Operating leases: capitalized on balance
+       sheet from 2019 onward, but not before!
+     • Unfunded defined benefit pension obligations
+• See Moody’s reading on Canvas for more details
+
+22
+JCPenney Example
+• Following the Gatto text book, we will use JC
+  Penney as an example this week and next
+• Background (nice summary here)
+     • 2010 Bill Ackman JCPenney activist play
+     • Hires Ron Johnson of Apple/Target
+     • Massive shift in strategy from “discounts” to
+       “fair and full pricing” and “mall” experience
+     • Shift was extremely negative for the business
+
+23
+JCPenney Stock Price
+               .4               Cumulative return on $1 invested, JCP stock
+
+
+
+                                                                Problems
+                           .2
+         Cumulative return
+                    0
+
+
+
+
+                                   Pershing
+     -.4    -.2-.6
+
+
+
+
+                                 31dec2010         30dec2011          31dec2012
+
+
+
+24
+JCPenney Ratings
+
+     JCPenney, credit ratings
+     (source: WRDS -- Capital IQ historical data)
+
+                   Date                             Rating
+                4/16/2009                            BB
+                 4/7/2010                            BB+
+                 3/7/2012                            BB
+                5/17/2012                            BB-
+                7/11/2012                             B+
+                11/9/2012                             B-
+                2/28/2013                           CCC+
+
+
+25
+JCPenney Capitalization
+JCPenney, capitalization (source: Capital IQ, Capitalization tab)
+
+                                                                    2009             2010             2011             2012
+Capitalization Detail
+Share Price                                                                $32.68           $36.18           $36.17           $16.17
+Shares Out.                                                                 236.2            229.9            218.3            219.8
+
+Market Capitalization                                                      7,720.0          8,316.8          7,895.9          3,553.4
+- Cash & Short Term Investments                                            3,011.0          2,622.0          1,507.0            930.0
++ Total Debt                                                               3,392.0          3,099.0          3,102.0          2,982.0
++ Pref. Equity                                                                   -                -                -                -
++ Total Minority Interest                                                        -                -                -                -
+- Long Term Marketable Securities                                                -                -                -                -
+= Total Enterprise Value (TEV)                                             8,101.0          8,793.8          9,490.9          5,605.4
+
+Book Value of Common Equity                                                4,778.0          5,460.0          4,010.0          3,171.0
++ Pref. Equity                                                                   -                -                -                -
++ Total Minority Interest                                                        -                -                -                -
++ Total Debt                                                               3,392.0          3,099.0          3,102.0          2,982.0
+= Total Capital                                                            8,170.0          8,559.0          7,112.0          6,153.0
+
+Note:
+Debt Equivalent Oper. Leases                                               2,432.0          2,432.0          2,440.0          2,352.0
+
+
+
+
+ 26
+JCPenney Key Ratios
+JC Penney: Key Ratios (source: Capital IQ, various tabs)
+
+                                                           2009           2010           2011           2012
+
+
+Total Debt                                                    3,392.0        3,099.0        3,102.0        2,982.0
+Net Debt                                                          381.0          477.0      1,595.0        2,052.0
+Debt Equiv. of Unfunded Proj. Benefit Obligation                  269.0      (541.0)            430.0          310.0
+Debt Equivalent Oper. Leases                                  2,432.0        2,432.0        2,440.0        2,352.0
+
+
+Interest Expense                                              (260.0)        (231.0)        (227.0)        (226.0)
+EBITDA                                                        1,175.0        1,347.0            996.0      (797.0)
+EBITDAR                                                       1,479.0        1,651.0        1,301.0        (496.0)
+Net Rental Exp.                                                   304.0          304.0          305.0          301.0
+
+
+Debt to EBITDA                                                     2.89           2.30           3.11           NM
+(Debt + Leases) to EBITDAR                                         3.94           3.35           4.26           NM
+Interest coverage                                                  4.52           5.83           4.39           NM
+
+EBITDAR to (lease payment + interest expense)                      2.62           3.09           2.45           NM
+
+
+
+
+27
+   JCPenney Debt Structure
+JCPenney, 2012 debt structure (source: Capital IQ -- Capital Structure Details)
+
+Instrument                            Type                     Outstanding Capacity Coupon     Maturity         Secured
+Revolving Credit Facility             Revolving Credit              -        1750        NA       Apr-29-2013    Yes, borrowing base
+Capital Leases                        Capital Lease                111.0              8.300%         2017               Yes
+5.65% Senior Notes Due 2020           Bonds and Notes              400.0              5.650%      Jun-01-2020            No
+5.75% Senior Notes Due 2018           Bonds and Notes              300.0              5.750%         2018                No
+6.375% Senior Notes Due 2036          Bonds and Notes              400.0              6.375%         2036                No
+6.875% Medium-Term Notes Due 2015 Bonds and Notes                  200.0              6.875%         2015                No
+6.9% Notes Due 2026                   Bonds and Notes               2.0               6.900%         2026                No
+7.125% Debentures Due 2023            Bonds and Notes              255.0              7.125%         2023                No
+7.4% Debentures Due 2037              Bonds and Notes              326.0              7.400%      Apr-01-2037            No
+7.625% Notes Due 2097                 Bonds and Notes              500.0              7.625%         2097                No
+7.65% Debentures Due 2016             Bonds and Notes              200.0              7.650%         2016                No
+7.95% Debentures Due 2017             Bonds and Notes              285.0              7.950%         2017                No
+Note Payable                          Bonds and Notes               3.0                 NA             -                 No
+Debt--Unfunded Projected Benefits     Off balance sheet           310.0                 NA            NA                 NA
+Debt equivalent of operating leases   Off balance sheet          2352.0                 NA            NA                 NA
+
+
+
+
+    28
+JCPenney Debt Prices
+     110
+     100
+     90
+     80
+     70
+
+
+
+
+      01jan2010             01jan2011             01jan2012     01jan2013
+
+                  JCP2023               JCP2036       JCP2037   JCP2015
+
+
+
+
+29
+    Step 2:
+Deeper dive on p
+Step 2 (a): Sources and Uses
+• For evaluation of new debt instrument, a sources
+  and uses table is crucial
+• Most common uses (at high level)
+     •   Leveraged buyout
+     •   Seasonal inventory fluctuations
+     •   Investment growth
+     •   Acquisition
+     •   Shareholder-friendly initiative (dividend, share repurchase)
+     •   Refinancing
+
+31
+Sources and Uses: Hertz 2005 LBO
+
+
+
+
+32
+Sources and Uses: VCC (from Gatto text)
+
+
+
+
+33
+Sources and Uses: HCA LBO (Gatto text)
+
+
+
+
+34
+Step 2 (b): Industry-level analysis
+• Context matters: evaluating a retail business is
+  not the same as a coal business
+• See Gatto text-book, Chapter 6 as a guide
+     •   Secularly declining industry
+     •   Nature of competition
+     •   Cyclicality
+     •   Government regulation
+     •   Customer concentration risk: if few customers for an industry, their creditworthiness matters
+     •   Product concentration risk: “all the eggs in one basket”
+     •   Fad/fashion risk
+     •   Commodity risk
+
+
+
+35
+JC Penney example: Decline in Retail
+• Hortacsu and Syverson 2015
+• Two major challenges to retail in person
+  shopping: (1) e-commerce, and (2) warehouse
+  clubs and super centers
+• HS 2015 argue (2) is more important
+• The list of victims is long: Sears, Radio Shack,
+  Circuit City, Toys R Us …
+
+
+
+36
+JCPenney within Retail: Gatto Text
+• The industry is extremely competitive … Kohl’s,
+  online retailers, discounters such as Walmart
+  and Target
+• Traditional shoppers skew older age, which
+  implies secular decline
+• Cyclical business with high fixed cost structure,
+  including some fixed labor costs and lease
+  payments
+
+
+37
+Takeaways
+• Steps toward building a credit investment thesis
+• Today we covered:
+ • Preliminaries: an initial look at p, d, and capital
+   structure
+ • Started the deeper dive into p, including
+   sources and uses and industry-level analysis
+
+
+
+
+38
+CommScope Secured Notes Case
+• Due in two weeks; all necessary files are posted
+  on Canvas
+• Please get started this week – it is a long and
+  detailed case that goes along with the lecture
+  material for next week
+• Two main components:
+     • Characterizing the debt and default risk
+     • Deep dive on operating performance issues
+
+39
+

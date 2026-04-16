@@ -1,0 +1,421 @@
+Class 4B: Recovery and Final Recommendation
+1.   Preliminaries: p, δ, and current capital structure
+
+2.   Deeper dive on p
+     a.   Sources and uses
+     b.   Industry analysis
+     c.   Profitability and forecasting
+     d.   Liquidity and maturity
+
+
+3.   Deeper dive on δ
+     a.   Valuation and priority structure
+     b.   Covenants
+     c.   Strategic considerations
+
+
+4.   Pricing, coupons, and principal payments
+
+5.   Final investment recommendation
+
+1
+    Step 3:
+Deeper dive on δ
+Step 3: Deeper Dive on Recovery Rate
+• So far, the impression you may have is that
+  default is to be absolutely avoided
+• This is not how distressed debt investors think
+• Investors seek to position themselves well in the
+  event of default
+• Three key elements determine recovery: priority,
+  valuation, and control
+• The contracts are crucial!
+
+3
+What Determines Priority in Default?
+• Priority is determined by claims on collateral
+  (whether debt is “secured”) …
+• … and contractual language among unsecured
+  debt (whether debt is “senior unsecured” or
+  “subordinated”)
+• It can also be affected by “structural
+  subordination,” described in more detail below
+
+
+
+4
+Will Debt be Treated as Secured in Default?
+• Generally, two types of security:
+    •   “Asset-based”; debt secured up to the liquidation
+        value of collateral (mortgage, accounts receivable)
+    •   “Blanket lien”: claim on “substantially all assets”,
+        excluding assets pledged to asset-based debt
+• “Blanket lien” is claim on future value of a
+  company after default (“going concern value”)
+• Foreclosure and bankruptcy rights give secured
+  holders highest priority in capital structure
+
+5
+Structural Subordination
+•   In a complex organization with multiple separate entities,
+    liabilities against a given entity are structurally senior to
+    all claims against the entity created by other entities in
+    the organization
+•   Example: Loans to a subsidiary are senior to all claims,
+    including secured claims, against the subsidiary by the
+    parent
+•   Idea that each wholly or partially owned subsidiary is a
+    separate corporation with its own boundaries of
+    “separateness”
+•   Organizational structure matters!
+6
+Structural Subordination – Example
+
+
+
+
+7
+Example for this Lecture: Six Flags
+• Background: Six Flags is an amusement park
+  company that files for Chapter 11 in June 2009
+• We will use this example to understand priority
+  structure, and how it interacts with valuation to
+  determine final recovery rate
+• Six Flags enters bankruptcy with a secured loan
+  agreement, and two unsecured bond positions,
+  with structural subordination at play
+
+
+8
+Six Flags Priority Structure
+
+
+
+
+9
+Priority Structure Determines the “Waterfall”
+• In a bankruptcy, a first order of business is to line
+  up the debt claims by priority: the “waterfall”
+• In theory, value after default distributed strictly
+  according to this priority (in practice it is pretty
+  close!)
+• Recovery rate (δ) closely related to priority of
+  your claim and enterprise value going forward
+• Priority and valuation go hand in hand!
+
+
+10
+Payoff to Each Class for Six Flags
+
+
+
+
+11
+Evolution of Bond Prices for SFO and SFI
+
+
+
+
+12
+Valuation Skills are Crucial!
+• Invest in either SFO or SFI? Depends crucially
+  on your estimate of going concern value!
+• If your going concern value estimate is below
+  $1110M, stay away
+• If it is ($1110M<V<$1510M), SFO position might
+  make sense (depending on current price)
+• If it is above $1510M, SFI position might make
+  sense (depending on current price)
+
+
+13
+What Happened in Six Flags
+• H Partners (a hedge fund) believed Six Flags
+  value much higher than current market value
+• Purchased large chunk of SFI bonds at low price
+• Valuation in bankruptcy evolved:
+     •   June 2009: $1250M
+     •   November 2009: $1400M
+     •   May 2010: $1800M
+• Given correct bet, H Partners earned huge return
+  and owned 24% of Six Flags after emergence!
+14
+Valuation Guidelines
+• Valuation covered extensively in other classes at
+  Booth (35200 in particular), so we will be brief
+• Main techniques:
+     • Discounted Cash Flow (DCF)
+     • Multiples
+      • Transaction multiples
+      • Trading multiples
+     • Liquidation analysis
+
+15
+Want More on Valuation?
+• If you need more practice with valuation, Chapter
+  11 in Gatto text book is excellent
+     • Does a valuation of JCPenney
+     • See also equity analyst reports on JCPenney
+• Going concern valuation in a bankruptcy requires
+  some special adjustments
+     • We will discuss these in detail in Week 8 after
+       the final quiz
+
+16
+Maturity is a Type of Priority
+• For debt instruments, maturity should be thought
+  of as a type of priority
+• Imagine two debt claims with same priority, but
+  one matures in 1 year, the other in 3 years
+• Even if priority is technically equal, claim
+  maturing at earlier date has bargaining power
+• But, two debt instruments in the same priority
+  class with different maturities treated the same in
+  Chapter 11 bankruptcy!
+
+17
+Covenants and Control
+• In the run up to default, control rights for debt-
+  holders become important in determining
+  ultimate position in default
+• Credit facility lenders become powerful given
+  structure of covenants
+• Second lien lenders also exert control, especially
+  if they are marginal source of financing
+• Bottom line: Control before default helps
+  determine priority in default
+
+18
+Loans – Covenants
+• Four types
+     •   Affirmative: What the borrower must do
+     •   Negative: What the borrower must not do
+     •   Financial: maintenance covenants that must be met
+     •   Incurrence: Springing restrictions based on not
+         meeting certain accounting ratios
+• Covenant-lite: few or no financial covenants
+
+
+
+19
+Common Negative Covenants for Loans
+• Restrictions on raising more debt
+• Restrictions on acquisitions/divestitures
+• Restricted payments to shareholders (dividends)
+• Restrictions on capital expenditures
+• “Sweep” covenants: requirement that cash
+  proceeds from any transaction or excess cash
+  flow be used to pre-pay debt
+
+
+
+20
+Loan Agreement, JCPenney, January 2012
+• Link is here (also on Canvas)
+• Try to learn the contract structure
+     • Covenants section
+     • What is the exact financial covenant?
+     • Borrowing base: what exactly is it?
+• Note: this information is summarized in the 10-K,
+  and “term sheets”, but useful to see contract!
+• Claude and Gemini term sheets also on Canvas
+
+21
+Summary of Loan Agreement in 2011 10-K
+Credit Facility
+
+On January 27, 2012, J. C. Penney Company, Inc., JCP and J. C. Penney Purchasing Corporation entered into a revolving credit facility in an
+amount up to $1,250 million (2012 Credit Facility), which amended and restated the Company’s prior credit agreement entered into in April 2011,
+with the same syndicate of lenders under the previous agreement, with JPMorgan Chase Bank, N.A., as administrative agent. The 2012 Credit
+Facility matures on April 29, 2016.
+
+The 2012 Credit Facility is an asset-based revolving credit facility and is secured by a perfected first-priority security interest in
+substantially all of our credit card receivables, accounts receivable and inventory. The 2012 Credit Facility is available for general corporate
+purposes, including the issuance of letters of credit. Pricing under the 2012 Credit Facility is tiered based on JCP’s senior unsecured long-term
+credit ratings issued by Moody’s Investors Service, Inc. and Standard & Poor’s Ratings Services. JCP’s obligations under the 2012 Credit Facility
+are guaranteed by J. C. Penney Company, Inc.
+
+Availability under the 2012 Credit Facility is limited to a borrowing base which allows us to borrow up to 85% of eligible accounts
+receivable, plus 90% of eligible credit card receivables, plus 85% of the liquidation value of our inventory, net of certain reserves. Letters
+of credit reduce the amount available to borrow by their face value.
+
+In the event that availability under the 2012 Credit Facility is at any time less than the greater of (1) $125 million or (2) 10% of the lesser of the total
+facility or the borrowing base then in effect, for a period of at least 30 days, the Company will be subject to a fixed charge coverage ratio
+covenant of 1.0 to 1.0 which is calculated as of the last day of the quarter and measured on a trailing four-quarter basis.
+
+The 2012 Credit Facility contains covenants including, but not limited to, restrictions on the Company’s and its subsidiaries’ ability to incur
+indebtedness; grant liens on assets; guarantee obligations; merge, consolidate, or sell assets; pay dividends or make other restricted payments;
+make investments; prepay or modify certain indebtedness; engage in transactions with affiliates; or enter into sale-leaseback transactions under
+certain conditions.
+
+We may borrow under our credit facility for general corporate purposes including, but not limited to, seasonal working capital needs and to support
+ongoing letters of credit. Our letters of credit totaled $144 million at the end of 2011. To further enhance our liquidity, on February 10, 2012, we
+increased the size of our revolving credit facility to $1,500 million.
+
+
+
+
+ 22
+JCPenney: Fixed Charge Coverage
+• From Section 6.11 of loan agreement:
+SECTION 6.11. Fixed Charge Coverage Ratio. Fixed Charge Coverage Ratio. During any period commencing on a date
+(each a “Commencement Date”) on which Availability is less than the greater of (i) 10% of the Line Cap and (ii)
+$125,000,000, and continuing until any later date on which Availability shall have exceeded such threshold for at least 30
+consecutive days, Holdings will not permit the Fixed Charge Coverage Ratio for any four fiscal-quarter period (including
+the four fiscal-quarter period most recently ended on or prior to the applicable Commencement Date) to be less than 1.00
+to 1.00.
+
+
+• Actual ratio calculated in 10-K exhibit here:
+
+
+
+
+ 23
+Bonds: Covenants
+• Indenture covenants are always incurrence-
+  based and relatively lax, compared to credit
+  agreements
+• Rarely the driving force behind borrower default,
+  compared to loan covenant violations
+• Come into play when major transaction happens
+  (think Marriott Case in early 1990s, for those of
+  you have seen it)
+
+
+24
+Bond versus Loan Covenants
+• In general loan covenants more restrictive and
+  more maintenance-based
+• Most obvious example: financial covenants that
+  require firm to maintain certain ratios
+• Violations of these covenants allow loan
+  creditors to exert substantial control
+• Bonds more incurrence-based, and therefore
+  weaker in terms of exerting control
+
+
+25
+Verde from Fitch:
+
+Compares bonds and loans for the same firms and
+argues that “the scope of bond restrictions is
+generally loose and adds little value in protecting
+bondholders … explicit protections afforded to high-
+yield bondholders are weak in comparison to those
+provided to leveraged loan creditors.”
+
+
+
+
+26
+Final Thoughts on Recovery Rate
+• Priority and enterprise value are the starting
+  point for calculating a potential recovery rate
+• However, creditors that have control prior to
+  default can improve their position
+• This means strategic considerations become
+  paramount
+• Given their importance, we devote two classes to
+  these strategic considerations (5B and 6A)
+
+
+27
+              Step 4:
+Pricing, Coupon, Principal Payments
+Step 4: Pricing, Coupon, Principal Payments
+• Amortization, excess cash flow sweeps
+• Coupon payments
+     •   Floating versus fixed rate
+     •   Pricing grid
+     •   Payment-in-kind
+• Timing of coupon payment
+• Up-front fees
+• Pre-payment penalties, call protection
+
+29
+Loans – Payment Details
+• Maturity: 3-7 years, revolver often shorter
+• Amounts up to $20B for largest
+• Spreads over SOFR 25 bps for CP back-up up to
+  1500 bps for very risky debt, can also have a
+  pricing grid based on debt to cash flow/ratings
+• Amortizations vary across tranche type, typically
+  1% to 10% per year
+• PIK: paying coupon with debt, especially
+  attractive for borrower if debt trades below par
+30
+High Yield Bonds: Pricing
+• Can be floating or fixed rate, but almost always
+  fixed rate
+• Repayment as semi-annual coupons plus “bullet”
+  payment at maturity
+• Change of control provision: Important as
+  protection against leveraged buy-outs, for
+  example
+• Difficult to renegotiate, given Trust Indenture Act
+  which requires unanimity
+
+31
+Call Provisions
+• Given difficulty in renegotiation, bonds are more
+  complicated in terms of rights to call bond
+  (purchase back at par value)
+• Call protection: Period where call is not allowed
+• Call premium: Premium that needs to be paid
+  when calling after call protection expires
+• Put provision: Allows bondholders to accelerate
+  payment at a defined price under certain events
+
+
+32
+More on Pricing Language in Bonds
+• Recall from Class 2B: Yield to maturity is
+  discount rate that sets promised payments equal
+  to current market price
+• Yield to Call: same but uses first call date as
+  promised maturity date
+• Yield to Worst: The lowest possible yield
+  generated given the stated calls prior to maturity
+• For yields, always use promised payments for
+  the bond, not expected payments
+
+33
+             Step 5:
+Final Investment Recommendation
+Step 5: Final Investment Recommendation
+• We have covered a lot! All of the steps are
+  background to an investment recommendation
+• Chapter 13 of Gatto text book has sample
+  investment recommendation memos
+• Chapter 19 of Gatto has a trade recommendation
+  for JCPenney bonds (We will do this in Class 6B)
+• The next two cases and final project have similar
+  goal: produce an insightful recommendation
+
+
+35
+Some General Guidelines on Recs
+• A good recommendation distills the information
+  into a few key insights that others miss
+• Don’t fall into the trap of: “look at all the work I
+  did!”; of course you did a lot of work, what is the
+  central conclusion?
+• Put forth a strong thesis backed by solid analysis
+     • Yes, you should provide necessary caveats
+     • But “fortune favors the bold”
+
+36
+Takeaways
+• Deeper dive on the determinants of the recovery
+  rate of a potential credit investment
+• Priority and valuation go hand in hand
+• Control provisions can be equally important
+• We are now in a position to start building specific
+  credit investment recommendations
+• Will cover strategic considerations next week
+
+
+
+37
+
