@@ -1,0 +1,332 @@
+Class 4A: Profitability, Liquidity, and Maturity
+1.   Preliminaries: p, δ, and current capital structure
+
+2.   Deeper dive on p
+     a.   Sources and uses
+     b.   Industry analysis
+     c.   Profitability and forecasting
+     d.   Liquidity and maturity
+
+
+3.   Deeper dive on δ
+     a.   Valuation and priority structure
+     b.   Covenants
+     c.   Strategic considerations
+
+
+4.   Pricing, coupons, and principal payments
+
+5.   Final investment recommendation
+
+1
+Step 2 (c): Profitability and forecasting
+• A crucial step: must have a solid sense of the
+  profitability of a firm
+• This is always true, but credit has some nuance:
+    •   Particularly attuned to downside risk …
+    •   … and related accounting shenanigans
+    •   Gatto: “while ripping apart financial statements and
+        seeing what others don’t is important for any
+        successful investor, it’s critical for credit investing”
+    •   (Note: today follows Gatto chapters 7 & 8 closely)
+
+2
+Evaluating Past Profitability: Overview
+1. Identify nonrecurring income and expenses
+2. Create an “adjusted historic” income statement
+3. Identify “red flags” in both revenues and
+   expenses
+4. Examine company’s competitors
+5. Write up central conclusions
+
+
+All of this is more art than science …
+
+3
+The JCPenney Case
+• As in Gatto text, lecture closely follows
+  JCPenney today as an example
+• 2012 10-K filing is here
+• It takes many examples to get good at this
+    •   CommScope case
+    •   Eastman Kodak case
+    •   Final project
+
+• If you work in this space, practice many cases!
+
+
+4
+JCPenney: Adjusting Profits and SG&A
+
+
+
+
+5
+Adjustments: where they are in 10-K filing
+Primary Pension Plan Lump-Sum Payment Offer
+
+In September 2012, as a result of a plan amendment, we offered approximately 35,000 participants in the Primary Pension Plan who
+separated from service and had a deferred vested benefit as of August 31, 2012 the option to receive a lump-sum settlement
+payment. These participants had until November 30, 2012 to elect to receive the lump-sum settlement payment with the payments to
+be made by the Company beginning on December 4, 2012 using assets from the Primary Pension Plan. As a result of the
+approximately 25,000 participants who elected the lump-sum settlements, we made payments totaling $439 million from the Primary
+Pension Plan’s assets and recognized settlement expense of $148 million for unrecognized actuarial losses. We also amended
+the Primary Pension Plan to allow for participants that separate from the Company on or after September 1, 2012 the option of a
+lump-sum settlement payment from the plan. The amendment also provided for automatic lump-sum settlement payments for
+participants with vested balances less than $5,000.
+
+
+
+
+Professor Sufi note: not sure exactly where the $91 number comes from in Gatto … my guess is it related to the $155 number here
+
+
+
+ 6
+JCPenney: Adjusting EBITDA
+
+
+
+
+7
+JCPenney: Going Back Further in History
+
+
+
+
+8
+JCPenney: Competitor Comparison
+
+
+
+
+9
+JCPenney: Summary of Investigation
+
+
+
+
+10
+Red Flags in Profitability: Examples
+• Dealer dumping: sales inflated as the company
+  pushes inventory to its dealers
+• Masking non-recurring revenue as recurring
+• Orders lagging shipments: Backlog is decreasing
+• M&A: Organic growth may be more accurate
+• Improperly capitalizing an operating expense,
+  counting routine expense as capital expenditure
+
+
+
+11
+Forecasting Profitability
+• Ability to accurately forecast depends on
+  information available to you
+• If underwriting new deal, you will typically have
+  the company model and access to management
+• If you are evaluating a secondary trade
+  opportunity, you will have financial statements
+  and analyst forecasts
+• First rule of modeling: “garbage in, garbage out”
+
+
+12
+Forecasting for Credit Investments
+• There will typically be three cases to examine:
+
+
+ 1. Management or consensus case
+ 2. Base case
+ 3. Downside case
+
+
+• Assumptions you make should reflect a deep
+  dive into the company and industry!
+
+13
+General Forecasting Guidelines
+• Revenues:
+     •   Historical sales growth
+     •   Potentially can go store by store
+     •   Analyst forecasts are common
+• Costs (COGS and SG&A): Ratio of revenue
+• Taxes: easy if company expects to be profitable
+
+
+
+
+14
+General Forecasting Guidelines (cont’d)
+• Capital expenditures and depreciation
+ •   These will be specific to a given firm
+ •   Usually based on historical capital outlays
+ •   Often assume long run condition: CapEx=Dep
+• Net working capital
+ •   Accounts receivable: ratio of forecasted sales
+ •   Accounts payable: ratio of forecasted COGS
+ •   Inventories: ratio of forecasted sales
+
+
+15
+Forecasting for Publicly-Traded Firms
+• Capital IQ: summarizes analyst forecasts for key
+  income statement and balance sheet measures
+     •   Example for Paramount Global as of today
+• Equity analyst reports: detailed discussion of
+  business, along with valuations and projections
+     •   Three examples for JCPenney as of 2013 (Canvas)
+     •   Can be accessed via Refinitiv LSEG
+• Gatto text has forecasts for JCPenney, see end
+  of Chapter 10
+16
+Capital IQ: Paramount Global
+
+
+
+
+17
+Capital IQ: Paramount Global (zoom in)
+
+
+
+
+18
+JCPenney: BofA Equity Analyst Example
+
+
+
+
+19
+JCPenney: Macquarie Analyst Example
+
+
+
+
+20
+Step 2 (d): Liquidity and Maturity
+• “How did you go bankrupt?” “Two ways,
+  gradually, then suddenly” (Hemingway)
+• Any credit investor must have solid sense of
+  liquidity situation of firm
+• Key themes: cash, unused revolver, cash flow
+  burn rate, debt maturity, working capital
+• 10-step process in Gatto, Chapter 8, I will
+  highlight some key aspects
+
+
+21
+Directly Available Liquidity
+• Usually made up of cash on the balance sheet
+  and unused portion of revolver
+• But some key questions:
+     •   Is the cash restricted, for example by lenders as
+         collateral for letters of credit?
+     •   Does the revolver have a borrowing base?
+     •   Are there letters of credit counting against revolver?
+     •   Is the firm in violation of financial covenants on
+         revolver?
+
+22
+Financial Covenant Violations
+• Financial covenants in loan agreements require
+  firms to meet thresholds (ex: debt to CF < 3)
+• 10 to 20% of public firms violate a loan
+  agreement financial covenant every year
+• Covenant violation gives creditor (1) Acceleration
+  rights and (2) Termination rights
+• Creditors bargain for better terms (amendments)
+• Will discuss more in coming weeks
+
+23
+Borrowing Base for a Revolver
+• Availability under revolver constrained by some
+  type of collateral value
+• Collateral can be proven oil reserves, accounts
+  receivable, inventory; anything protecting lender
+• A prime example of an “asset-based loan”
+• May limit availability of revolver at crucial time
+• Can trigger a downward spiral for a firm
+ •   Example: for an oil company, oil prices fall, company
+     must pay down debt just as revenue collapsing
+
+24
+Example for JCPenney, in 2012 10-K filing
+
+
+
+
+25
+Debt Maturity Schedule
+• Debt maturity schedule for next five years
+  available for publicly traded firms
+• Be a bit cautious:
+     •   Covenant violation allows for acceleration of a loan
+     •   Bondholders can sometimes force company to
+         purchase bonds at face value before maturity (“put
+         provision”)
+     •   Must read the debt financial footnote of 10-K
+         carefully!
+
+
+26
+The Maturity Wall: Pay Attention!
+• A common event that leads to “action” in
+  distressed debt investing is a large principal
+  payment coming due
+• Pay close attention to this in the cases you do
+  over the next few weeks
+• Firms will usually be looking to refinance to buy
+  time, leading to liability management exercises
+  (LMEs), covered in weeks 5 and 6
+
+
+27
+Maturity Wall: Recent Evidence
+
+
+
+
+28
+FCF for Liquidity (“Cash Flow Burn Rate”)
+• Formula in Gatto text book:
+
+
+
+
+29
+Other Considerations for Liquidity
+• Changes in working capital (could vary
+  considerably based on industry)
+• Trade creditor relationships
+• Can the firm easily refinance maturing debt?
+• Is there collateral unclaimed for more revolver?
+• Capital expenditure flexibility
+• Other sources of liquidity such as sale of non-
+  core assets
+
+30
+JCPenney Example: Liquidity and Maturity
+
+
+
+
+31
+JCPenney Example: Cash Flow Burn
+
+
+
+
+32
+Takeaways
+• Continuing the steps toward building a credit
+  investment thesis
+• This lecture we continued the deep dive on p
+ • Evaluating the profitability of the firm, both in
+   the past and going forward
+ • Understanding the liquidity situation of the firm,
+   which is crucial for thinking through default
+   probability
+
+
+33
+
